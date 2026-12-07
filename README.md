@@ -37,24 +37,89 @@
 
 ## 🚀 Featured Flagship Projects
 
-* ⚡ **[GOAT Code Editor (`GOAT-CE`)](https://github.com/Tharun4743/GOAT-CE)** · [Live App](https://goatcode-editor.onrender.com) — Real-time collaborative cloud IDE (`React 19.2`, `Monaco`, `Socket.IO`, `Express 5.2`, `PostgreSQL`) featuring a pure WebRTC P2P voice mesh, Piston execution, and OpenRouter AI assistant (*Code Thugs 2K26 1st Place*).
-* 🏛️ **[VSBEC IT Vault (`taskmanager`)](https://github.com/Tharun4743/taskmanager)** · [Live Portal](https://taskmanagervsbec.vercel.app/) — Institutional task governance, automated LeetCode/GitHub sync, and proctored Monaco + Judge0 CE coding sandbox (`React 19`, `Express 4`, `53 PostgreSQL tables`) serving 365+ students (*SIH 2026 Top 50*).
-* 🔍 **[FINDORA AI](https://github.com/Tharun4743/findora-ai)** · [Live Portal](https://findoravsbec.vercel.app) — Campus lost & found network combining a 6-signal weighted matcher, blind verification quizzes, GPS-watermarked capture, Gemini 2.5 Flash assistant, and Telegram Bot `@findoravsb_bot` (*Neural Minds 3rd Prize*).
-* 🏢 **[Work Suite HRMS](https://github.com/Tharun4743/odoohackathon)** · [Live Demo](https://worksuite-hrms.onrender.com) — Full-stack workforce and payroll suite (`React 19`, `Express 5`, `PostgreSQL`) with Brevo 2-step email OTP onboarding, leave workflows, and vector `jsPDF` payslips (*Odoo × NMIT 2026 Finalist*).
-* 🎓 **[CampusConnect](https://github.com/Tharun4743/CampusConnect)** · [Live App](https://campusconnect-yg4h.onrender.com) — Institutional placement portal (`React 19`, `Express 4`, `Socket.IO 4.8`, `19-table Supabase PG`) with Google Gemini ATS resume scoring, Google OAuth 2.0, and 2FA Email OTP (*Neura Global Internship*).
-* 🪖 **[Smart Helmet IoT Safety System](https://github.com/Tharun4743/AGILE-INNOVATORS-smart-helmet-)** — Dual-unit RF `433MHz` rider safety system combining IR helmet wear detection, MQ-3 alcohol sensing, eye-blink fatigue monitoring, and sub-500ms relay ignition interlock (*SIH 2025 Top 50*).
-* 🧠 **[TK-Vault (`AURA`)](https://github.com/Tharun4743/TK-Vault)** — 100% air-gapped document intelligence and offline RAG workstation (`Java 17`, `Spring Boot 3.3`, `Okapi BM25`, `Apache PDFBox/POI`, `PyTorch` scratch Transformer, `React 19`).
-* 📊 **[GitHub Profile Visualizer](https://github.com/Tharun4743/github-profile-visualizer)** · [Marketplace Action](https://github.com/marketplace/actions/github-profile-visualizer) — Published Node.js 20 GitHub Action & CLI generating **14-in-1** pure SVG developer telemetry cards with zero headless browser dependencies.
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <b>⚡ <a href="https://github.com/Tharun4743/GOAT-CE">GOAT Code Editor (GOAT-CE)</a></b><br/>
+      <sub><i>Code Thugs 2K26 — 1st Place National Winner</i></sub><br/><br/>
+      Real-time collaborative cloud IDE with browser WebRTC voice mesh, multi-language Piston execution &amp; OpenRouter AI assistant.<br/><br/>
+      <sub><b>Stack:</b> React · Monaco · Socket.IO · WebRTC · Express · PostgreSQL</sub><br/><br/>
+      <a href="https://github.com/Tharun4743/GOAT-CE"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+      <a href="https://goatcode-editor.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <b>🏛️ <a href="https://github.com/Tharun4743/taskmanager">VSBEC IT Vault (TaskManager)</a></b><br/>
+      <sub><i>SIH 2026 Top 50 Nominee · Adopted by 365+ Students</i></sub><br/><br/>
+      Academic governance portal with live LeetCode/GitHub sync, proctored Monaco + Judge0 CE sandbox &amp; Telegram Bot alerts.<br/><br/>
+      <sub><b>Stack:</b> React · Vite · Express · PostgreSQL · Monaco · Judge0 CE</sub><br/><br/>
+      <a href="https://github.com/Tharun4743/taskmanager"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+      <a href="https://taskmanagervsbec.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+      <a href="https://t.me/IT_TaskManager_Alerts_bot"><img src="https://img.shields.io/badge/Bot-@IT__TaskManager__Alerts__bot-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Bot" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🔍 <a href="https://github.com/Tharun4743/findora-ai">FINDORA AI</a></b><br/>
+      <sub><i>Neural Minds AI/ML Hackathon — 3rd Prize</i></sub><br/><br/>
+      Campus lost &amp; found network featuring 6-signal weighted matching, blind verification quizzes, GPS capture &amp; Telegram alerts.<br/><br/>
+      <sub><b>Stack:</b> React · Express · Supabase · Gemini AI · Telegram Bot</sub><br/><br/>
+      <a href="https://github.com/Tharun4743/findora-ai"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+      <a href="https://findoravsbec.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <b>🏢 <a href="https://github.com/Tharun4743/odoohackathon">Work Suite HRMS (Dayflow)</a></b><br/>
+      <sub><i>Odoo × NMIT Bangalore 2026 — National Finalist</i></sub><br/><br/>
+      Full-stack workforce &amp; payroll suite with Brevo 2-step email OTP onboarding, leave approvals &amp; vector PDF payslips.<br/><br/>
+      <sub><b>Stack:</b> React · Express · PostgreSQL · Brevo · jsPDF</sub><br/><br/>
+      <a href="https://github.com/Tharun4743/odoohackathon"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+      <a href="https://worksuite-hrms.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=render&logoColor=white" alt="Live Demo" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🎓 <a href="https://github.com/Tharun4743/CampusConnect">CampusConnect</a></b><br/>
+      <sub><i>Neura Global Full-Stack Internship</i></sub><br/><br/>
+      Placement portal orchestrating Socket.IO recruitment drives, Gemini ATS resume scoring, Google OAuth &amp; 2FA OTP.<br/><br/>
+      <sub><b>Stack:</b> React · Express · Socket.IO · Supabase · Gemini AI</sub><br/><br/>
+      <a href="https://github.com/Tharun4743/CampusConnect"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+      <a href="https://campusconnect-yg4h.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=render&logoColor=white" alt="Live Demo" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <b>🛡️ <a href="https://github.com/Tharun4743/SecureMailScope">SecureMailScope</a></b><br/>
+      <sub><i>Email Cryptographic Posture Engine &amp; MV3 Extension</i></sub><br/><br/>
+      Audits SPF, DKIM, DMARC, STARTTLS, MTA-STS, DANE &amp; PCAP captures with an evidence-grounded Ollama advisor.<br/><br/>
+      <sub><b>Stack:</b> Python · FastAPI · OpenSSL · Ollama · Chrome/Edge MV3</sub><br/><br/>
+      <a href="https://github.com/Tharun4743/SecureMailScope"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🧠 <a href="https://github.com/Tharun4743/TK-Vault">TK-Vault (AURA)</a></b><br/>
+      <sub><i>100% Air-Gapped Local RAG Workstation</i></sub><br/><br/>
+      Offline document intelligence engine pairing Java Okapi BM25 search &amp; PDFBox/POI with a custom PyTorch Transformer.<br/><br/>
+      <sub><b>Stack:</b> Java 17 · Spring Boot · PyTorch · SQLite · React</sub><br/><br/>
+      <a href="https://github.com/Tharun4743/TK-Vault"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <b>📊 <a href="https://github.com/Tharun4743/github-profile-visualizer">GitHub Profile Visualizer</a></b><br/>
+      <sub><i>Published GitHub Marketplace Action</i></sub><br/><br/>
+      Zero-browser Node.js Action &amp; CLI generating 14-in-1 isometric 3D contribution skylines &amp; developer telemetry SVGs.<br/><br/>
+      <sub><b>Stack:</b> Node.js · GitHub Actions · Pure SVG Engine</sub><br/><br/>
+      <a href="https://github.com/Tharun4743/github-profile-visualizer"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+      <a href="https://github.com/marketplace/actions/github-profile-visualizer"><img src="https://img.shields.io/badge/Marketplace-6366F1?style=flat-square&logo=githubactions&logoColor=white" alt="Marketplace" /></a>
+    </td>
+  </tr>
+</table>
 
-### 🛠️ Security, Tooling & Applied Systems
-
-| System | Engineering Focus |
-| :--- | :--- |
-| 🛡️ **[SecureMailScope](https://github.com/Tharun4743/SecureMailScope)** | Email crypto posture engine (`SPF`/`DKIM`/`DMARC`/`STARTTLS`/`MTA-STS`/`DANE`/`PCAP`), FastAPI (`25` routes, `44` tests), Ollama & MV3 extension |
-| 🎨 **[TK Code Studio](https://github.com/Tharun4743/TK_CodeStudio)** | Zero-dep Node.js `18+` visual live editor writing Shadow-DOM edits straight to source files & `.live/pending.json` agent queues |
-| 📱 **[FieldSync (`erodde`)](https://github.com/Tharun4743/FORGEX-AI)** · [Live](https://fieldsyncerode.vercel.app) | Offline-first inspection PWA/TWA with `Dexie v4` (`Schema v6`), `Yjs CRDT`, `6 MB` resumable Cloudinary chunks & `37/37` Vitest tests |
-| 🚌 **[Bus-attendance](https://github.com/Tharun4743/Bus-attendance)** | Geofenced Haversine transit attendance PWA pairing FIDO2 WebAuthn passkeys with Gemini 2.5 & Groq Vision face checks |
-| 💬 **[Techy Tharun's Chatbox](https://github.com/Tharun4743/Tharun-s-Chatbox)** · [Live](https://tharunchatbox.onrender.com) | `Next.js 15` + `NextAuth v5` Google SSO chat workspace with Groq/OpenRouter/OpenAI key rotation & `Prisma 7` Neon storage |
+<p align="center">
+  <sub><b>More Systems:</b>
+    <a href="https://github.com/Tharun4743/AGILE-INNOVATORS-smart-helmet-">Smart Helmet IoT (SIH 2025 Top 50)</a> ·
+    <a href="https://github.com/Tharun4743/TK_CodeStudio">TK Code Studio</a> ·
+    <a href="https://github.com/Tharun4743/FORGEX-AI">FieldSync PWA</a> ·
+    <a href="https://github.com/Tharun4743/Bus-attendance">Bus-attendance</a> ·
+    <a href="https://github.com/Tharun4743/Tharun-s-Chatbox">Techy Tharun's Chatbox</a>
+  </sub>
+</p>
 
 ---
 
