@@ -67,11 +67,11 @@
       <a href="https://findoravsbec.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
     </td>
     <td width="50%" valign="top">
-      <b>🏢 <a href="https://github.com/Tharun4743/odoohackathon">Work Suite HRMS (Dayflow)</a></b><br/>
+      <b>🏢 <a href="https://github.com/Tharun4743/WorkSuite-HRMS">Work Suite HRMS (Dayflow)</a></b><br/>
       <sub><i>Odoo × NMIT Bangalore 2026 — National Finalist</i></sub><br/><br/>
       Full-stack workforce &amp; payroll suite with Brevo 2-step email OTP onboarding, leave approvals &amp; vector PDF payslips.<br/><br/>
       <sub><b>Stack:</b> React · Express · PostgreSQL · Brevo · jsPDF</sub><br/><br/>
-      <a href="https://github.com/Tharun4743/odoohackathon"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+      <a href="https://github.com/Tharun4743/WorkSuite-HRMS"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
       <a href="https://worksuite-hrms.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=render&logoColor=white" alt="Live Demo" /></a>
     </td>
   </tr>
@@ -113,9 +113,9 @@
 
 <p align="center">
   <sub><b>More Systems:</b>
-    <a href="https://github.com/Tharun4743/AGILE-INNOVATORS-smart-helmet-">Smart Helmet IoT (SIH 2025 Top 50)</a> ·
+    <a href="https://github.com/Tharun4743/SmartHelmet-IoT">Smart Helmet IoT (SIH 2025 Top 50)</a> ·
     <a href="https://github.com/Tharun4743/TK_CodeStudio">TK Code Studio</a> ·
-    <a href="https://github.com/Tharun4743/FORGEX-AI">FieldSync PWA</a> ·
+    <a href="https://github.com/Tharun4743/FieldSync">FieldSync PWA</a> ·
     <a href="https://github.com/Tharun4743/Bus-attendance">Bus-attendance</a> ·
     <a href="https://github.com/Tharun4743/Tharun-s-Chatbox">Techy Tharun's Chatbox</a>
   </sub>
