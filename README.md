@@ -1,67 +1,82 @@
 <div align="center">
 
-# Hi, I'm Tharunkumar K 👋
+# Hi, I'm Tharunkumar K
 
-### 🏆 2× Hackathon Winner | CODE THUGS 2K26 🥇 | Neural Minds 🥉 | India Innovates 2026 & Odoo × NMIT 2026 Finalist 🇮🇳 | SIH 2025 & 2026 Top 50 | Best GitHub profile @VSB ENGINEERING COLLEGE | Full Stack & AI Developer
+### Full-Stack Systems Engineer · AI/ML Developer · Information Technology Undergraduate
 
 <p align="center">
-  🎓 <b>Pursuing B.Tech in Information Technology</b> at <a href="https://vsbec.com"><b>V.S.B. Engineering College, Karur</b></a> (Batch 2024–2028)<br/>
-  🌟 Recognized for holding the <b>Best GitHub Profile & Top Student Developer</b> at <b>V.S.B. Engineering College (VSBEC)</b>
+  <b>B.Tech in Information Technology</b> — <a href="https://vsbec.com"><b>V.S.B. Engineering College, Karur</b></a> (2024–2028 · CGPA 8.5)<br/>
+  Karur, Tamil Nadu, India
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Degree-B.Tech_IT_%7C_CGPA_8.5-0284c7?style=for-the-badge&logo=googleacademic&logoColor=white" alt="B.Tech IT VSB Engineering College" />
-  <img src="https://img.shields.io/badge/College-V.S.B._Engineering_College-0f766e?style=for-the-badge&logo=affinity&logoColor=white" alt="V.S.B. Engineering College Karur" />
-  <img src="https://img.shields.io/badge/Awards-2×_Hackathon_Winner-ffd700?style=for-the-badge&logo=target&logoColor=black" alt="2x Hackathon Winner" />
-  <img src="https://img.shields.io/badge/GitHub-Best_Profile_@VSBEC-0284c7?style=for-the-badge&logo=github&logoColor=white" alt="Best GitHub Profile VSB Engineering College" />
-  <img src="https://img.shields.io/badge/Location-Karur%2C_Tamil_Nadu-ff4757?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Karur, Tamil Nadu, India" />
+  <img src="https://img.shields.io/badge/B.Tech_IT-CGPA_8.5-0F172A?style=for-the-badge" alt="B.Tech IT CGPA 8.5" />
+  <img src="https://img.shields.io/badge/Code_Thugs_2K26-1st_Place_Winner-1D4ED8?style=for-the-badge" alt="Code Thugs 2K26 Winner" />
+  <img src="https://img.shields.io/badge/SIH_2025_%26_2026-Top_50_Nominee-047857?style=for-the-badge" alt="SIH 2025 and 2026 Top 50" />
+  <img src="https://img.shields.io/badge/Odoo_%C3%97_NMIT_2026-National_Finalist-4338CA?style=for-the-badge" alt="Odoo x NMIT 2026 Finalist" />
+  <img src="https://img.shields.io/badge/Contributions_(Last_Year)-7%2C316-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="7316 Contributions in the Last Year" />
 </p>
 
 <p align="center">
-  <a href="https://tharunkumark4743.netlify.app/">🌐 <b>Portfolio</b></a> ·
-  <a href="https://www.linkedin.com/in/tharunkumark4743">💼 <b>LinkedIn</b></a> ·
-  <a href="https://leetcode.com/u/Tharunkumar__K/">🧩 <b>LeetCode</b></a> ·
-  <a href="mailto:tharunkumark42007@gmail.com">📧 <b>Email</b></a>
+  <a href="https://tharunkumark4743.netlify.app/"><b>Portfolio</b></a> ·
+  <a href="RESUME.md"><b>Resume</b></a> ·
+  <a href="https://www.linkedin.com/in/tharunkumark4743"><b>LinkedIn</b></a> ·
+  <a href="https://leetcode.com/u/Tharunkumar__K/"><b>LeetCode</b></a> ·
+  <a href="mailto:tharunkumark42007@gmail.com"><b>Email</b></a>
 </p>
 
 </div>
 
 ---
 
-## ⚡ Highlights & Key Accolades
+## Highlights & Engineering Experience
 
-* 🌟 **Best GitHub Profile & Top Developer** — [V.S.B. Engineering College, Karur](https://vsbec.com) (Rank #1 campus developer, 6,271+ commits, 33+ public repos)
-* 🥇 **Winner — Code Thugs 2K26** (1st Place National Hackathon Winner with GOAT-CE collaborative IDE)
-* 🥉 **3rd Prize — Neural Minds AI/ML Hackathon** (Department of AI & ML, VSBEC with FINDORA AI)
-* 🚀 **Smart India Hackathon (SIH)** — 2025 & 2026 Top 50 National Nominee (VSBEC IT Vault & Smart Helmet IoT)
-* 🇮🇳 **India Innovates 2026 & Odoo × NMIT Bangalore 2026** — National Finalist (Work Suite HRMS)
-* 👨‍💼 **Department Student Coordinator & SIH IT Coordinator** — Information Technology, V.S.B. Engineering College
-* 🎓 **GeeksforGeeks Campus Mantri 2026** — VSB Engineering College Student Ambassador
+* **Hackathon Recognition:** 1st Place National Winner at **Code Thugs 2K26** (`GOAT Code Editor`); 3rd Prize at **Neural Minds AI/ML Hackathon** (`FINDORA AI`); National Finalist at **Odoo × NMIT Bangalore 2026** (`Work Suite HRMS`) and **India Innovates 2026**; Top 50 National Nominee at **Smart India Hackathon (SIH) 2025 & 2026**.
+* **Engineering Internships:** Full-Stack Engineering Intern at **Neura Global** (architected `CampusConnect` recruitment platform with Gemini ATS screening and Socket.IO updates); Software Development Intern at **Infosys Springboard** (`StarWall`).
+* **Institutional & Developer Leadership:** Department Student Coordinator & SIH IT Coordinator at **V.S.B. Engineering College**; **GeeksforGeeks Campus Mantri 2026**.
+* **Open-Source Activity:** **7,316 contributions in the last year** across full-stack platforms, AI/ML workflows, cryptographic email auditing, and developer tooling.
 
 ---
 
-## 💻 Featured Flagship Projects
+## Featured Engineering Systems
 
-* ⚡ **[Github Profile Visualizer](https://github.com/Tharun4743/github-profile-visualizer):** Published GitHub Action & 13-in-1 pure SVG developer telemetry suite on GitHub Marketplace.
-* 🏛️ **[VSBEC IT Vault (taskmanager)](https://github.com/Tharun4743/taskmanager):** Sandboxed multi-compiler IDE & campus governance ecosystem actively adopted by **365+ students** at V.S.B. Engineering College (SIH 2026 Top 50).
-* ⚡ **[GOAT Code Editor](https://github.com/Tharun4743/GOAT-CE):** Real-time collaborative cloud IDE with custom peer-to-peer WebRTC voice mesh (Code Thugs 2K26 1st Place National Winner).
-* 🔍 **[FINDORA AI](https://github.com/Tharun4743/findora-ai):** Campus lost & found correlation engine with Google Gemini 2.5 Flash (Neural Minds AIML Hackathon 3rd Prize).
-* 🎓 **[CampusConnect](https://github.com/Tharun4743/CampusConnect):** Enterprise collegiate placement governance platform with real-time Socket.IO interview funnels & Cloudinary document vault (Neura Global Internship).
-* 🪖 **[Smart Helmet IoT Safety System](https://github.com/Tharun4743/AGILE-INNOVATORS-smart-helmet-):** Dual-unit RF 433MHz rider safety ignition interlock (SIH 2025 Top 50).
-* 🏢 **[Work Suite HRMS](https://github.com/Tharun4743/WorkSuite-HRMS):** Enterprise workforce operations & payroll suite (Odoo × NMIT Bangalore 2026 National Finalist).
+### Flagship Platforms & Hackathon Systems
+
+| Project | Core Stack | Scope & Recognition |
+| :--- | :--- | :--- |
+| [**SecureMailScope**](https://github.com/Tharun4743/SecureMailScope) | `Python 3.11`, `FastAPI`, `OpenSSL/PyCA`, `SQLAlchemy`, `Ollama`, `MV3` | Cryptographic email posture engine (`SPF`/`DKIM`/`DMARC`/`STARTTLS`/`MTA-STS`/`DANE`/`PCAP`), 25 API endpoints, 44 pytest cases, and Chrome/Edge extension. |
+| [**VSBEC IT Vault (`taskmanager`)**](https://github.com/Tharun4743/taskmanager) | `React 19`, `Vite 6`, `Express 4`, `PostgreSQL (53 tables)`, `Monaco`, `Judge0 CE` | Academic task governance & proctored coding sandbox adopted by 365+ students at VSBEC (**SIH 2026 Top 50**). |
+| [**GOAT Code Editor**](https://github.com/Tharun4743/GOAT-CE) | `React 19.2`, `Monaco`, `Socket.IO`, `WebRTC P2P`, `Express 5.2`, `PostgreSQL` | Real-time collaborative cloud IDE with browser WebRTC voice mesh, Piston runner & OpenRouter AI (**Code Thugs 2K26 Winner**). |
+| [**TK-Vault (`AURA`)**](https://github.com/Tharun4743/TK-Vault) | `Java 17`, `Spring Boot 3.3`, `Okapi BM25`, `PDFBox/POI`, `PyTorch`, `React 19` | Offline document intelligence & air-gapped RAG workstation powered by a custom PyTorch scratch Transformer. |
+| [**FINDORA AI**](https://github.com/Tharun4743/findora-ai) | `React 19.2`, `Express 5.2`, `SQLite + Supabase PG`, `Gemini 2.5 Flash`, `Telegram` | 6-signal campus lost & found matching network with blind ownership quizzes & GPS capture (**Neural Minds 3rd Prize**). |
+| [**CampusConnect**](https://github.com/Tharun4743/CampusConnect) | `React 19`, `Express 4`, `Socket.IO 4.8`, `Supabase PG (19 tables)`, `Gemini` | Placement governance platform with Gemini ATS resume scoring, Google OAuth 2.0 & 2FA OTP (**Neura Global Internship**). |
+| [**Work Suite HRMS**](https://github.com/Tharun4743/odoohackathon) | `React 19.2`, `Express 5.2`, `PostgreSQL`, `Brevo REST v3`, `jsPDF` | Workforce operations & payroll portal with 2-step OTP onboarding, leave approvals & vector payslips (**Odoo × NMIT 2026 Finalist**). |
+
+### Developer Tooling, Offline PWAs & Embedded Systems
+
+| Project | Core Stack | Engineering Focus |
+| :--- | :--- | :--- |
+| [**GitHub Profile Visualizer**](https://github.com/Tharun4743/github-profile-visualizer) | `Node.js 20`, `@actions/core`, `@vercel/ncc`, `Pure SVG` | Published GitHub Marketplace Action & CLI generating 14-in-1 isometric 3D & developer telemetry SVGs with zero browser runtime deps. |
+| [**TK Code Studio**](https://github.com/Tharun4743/TK_CodeStudio) | `Node.js 18+ ESM (0 deps)`, `Shadow DOM`, `Vite Plugin` | Zero-dependency live visual editor mapping browser DOM edits directly to source code & `.live/pending.json` agent queues. |
+| [**FieldSync**](https://github.com/Tharun4743/FORGEX-AI) | `React 19.2`, `Dexie v4 (Schema v6)`, `Yjs CRDT`, `Bubblewrap TWA` | Offline-first field inspection PWA/Android TWA with 6 MB resumable Cloudinary chunks & 37/37 passing Vitest suites. |
+| [**Bus-attendance**](https://github.com/Tharun4743/Bus-attendance) | `React 18`, `Express 4`, `PostgreSQL (11 RLS tables)`, `WebAuthn`, `Gemini/Groq Vision` | Geofenced Haversine transit attendance PWA pairing FIDO2 passkeys with dual-cloud AI face verification. |
+| [**Techy Tharun's Chatbox**](https://github.com/Tharun4743/Tharun-s-Chatbox) | `Next.js 15`, `NextAuth v5`, `Prisma 7`, `Neon PG` | Multi-provider AI workspace featuring Groq/OpenRouter/OpenAI key rotation and PDF/DOCX attachment parsing. |
+| [**Smart Helmet IoT**](https://github.com/Tharun4743/AGILE-INNOVATORS-smart-helmet-) | `Arduino C/C++`, `RF 433MHz`, `MQ-3 & IR Sensors`, `Relay` | Dual-unit rider helmet safety & ignition interlock system (**SIH 2025 Top 50 Nominee**). |
 
 ---
 
-## 🛠️ Skills & Technologies
+## Technical Stack
 
-* **Languages:** Java 17, TypeScript, JavaScript, Python, C/C++, SQL
-* **Frontend:** React 19, Next.js 15, Vite, Tailwind CSS, Monaco Editor Core
-* **Backend & Systems:** Node.js, Express, REST APIs, Socket.IO, WebRTC, PostgreSQL, Supabase, Neon
-* **Tools & Cloud:** Docker, Git, GitHub Actions, Google Gemini AI, Cloudinary, Render, Vercel
+| Domain | Verified Technologies |
+| :--- | :--- |
+| **Languages** | `Java 17`, `TypeScript`, `JavaScript (ES6+)`, `Python 3.11+`, `C`, `C++`, `SQL` |
+| **Frontend & Client** | `React 19`, `Next.js 15`, `Vite`, `Tailwind CSS v4`, `Monaco Editor`, `HTML5 Canvas`, `IndexedDB (Dexie.js / Yjs CRDT)`, `Chrome/Edge MV3 Extensions`, `Shadow DOM` |
+| **Backend & Persistence** | `Node.js`, `Express 4/5`, `FastAPI`, `Spring Boot 3.3`, `Socket.IO`, `WebRTC P2P`, `Playwright`, `PostgreSQL`, `SQLite`, `Prisma`, `SQLAlchemy`, `Supabase`, `Neon` |
+| **AI, Security & Cloud** | `PyTorch`, `Google Gemini AI`, `Ollama (Local LLMs)`, `Groq`, `OpenSSL / PyCA (SPF/DKIM/DMARC/STARTTLS/PCAP)`, `FIDO2/WebAuthn`, `Docker`, `GitHub Actions`, `Cloudinary`, `Brevo`, `Vercel`, `Render`, `Netlify` |
 
 ---
 
-## 📊 Engineering Telemetry
+## Engineering Telemetry
 
 <div align="center">
 
@@ -72,7 +87,7 @@
 
 <br/><br/>
 
-### 🐍 365-Day Contribution Snake
+### 365-Day Contribution Snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/github-contribution-grid-snake-dark.svg">
@@ -82,17 +97,14 @@
 
 <br/><br/>
 
-[![Profile Views](https://hits.sh/github.com/Tharun4743.svg?style=for-the-badge&label=PROFILE+VIEWS&color=0284c7)](https://hits.sh/github.com/Tharun4743/)
+[![Profile Views](https://hits.sh/github.com/Tharun4743.svg?style=for-the-badge&label=PROFILE+VIEWS&color=0F172A)](https://hits.sh/github.com/Tharun4743/)
+
+<!-- RECENT_TELEMETRY_SYNC_START -->
+<p align="center">
+  <sub>Automated Profile Telemetry Sync: Ready for scheduled 3D Skyline &amp; 365-Day Contribution Snake updates via <code>sync-telemetry.js</code></sub>
+</p>
+<!-- RECENT_TELEMETRY_SYNC_END -->
 
 </div>
 
-<!-- =========================================================================
-SEO & Search Engine Indexing Metadata:
-Entity: Tharunkumar K (Tharun4743 / tharunkumark4743)
-Institution: V.S.B. Engineering College, Karur (VSBEC / V.S.B. Engineering College)
-Department: Department of Information Technology (Batch 2024-2028)
-Keywords: best github profile vsb engineering college, best github profile in vsb engineering college, vsb engineering college best github profile, vsb best github profile, top github profile vsb engineering college, best student developer vsb engineering college, best developer in vsb engineering college, tharunkumar k best github profile, tharunkumar k vsb engineering college, tharun4743 vsb engineering college, vsb engineering college student developer github, vsb engineering college karur developer profiles, code thugs 2k26 winner, neural minds hackathon 3rd prize, india innovates 2026 finalist, odoo nmit 2026 finalist, sih 2025 2026 top 50, full stack ai developer
-Primary Distinctions: 2x Hackathon Winner, Code Thugs 2K26 1st Place Winner, Neural Minds 3rd Prize, India Innovates 2026 & Odoo x NMIT 2026 Finalist, SIH 2025 & 2026 Top 50, Best GitHub Profile at VSB Engineering College
-Canonical Portfolio: https://tharunkumark4743.netlify.app/
-VSB Showcase: https://tharunkumark4743.netlify.app/vsb-engineering-college-github-profiles/
-========================================================================= -->
+<!-- Canonical profile README synced via .github/workflows/unified-profile-sync.yml -->
