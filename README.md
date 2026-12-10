@@ -13,7 +13,6 @@
   <img src="https://img.shields.io/badge/Focus-Full--Stack_%26_AI_Systems-0284c7?style=for-the-badge" alt="Focus Full-Stack and AI Systems" />
   <img src="https://img.shields.io/badge/Code_Thugs_2K26-1st_Place_Winner-ffd700?style=for-the-badge" alt="Code Thugs 2K26 1st Place Winner" />
   <img src="https://img.shields.io/badge/SIH_2025_%26_2026-Top_50_Nominee-10b981?style=for-the-badge" alt="SIH 2025 and 2026 Top 50" />
-  <img src="https://img.shields.io/badge/GitHub-7%2C316_Contributions_(1Y)-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="7316 Contributions in the Last Year" />
 </p>
 
 <p align="center">
