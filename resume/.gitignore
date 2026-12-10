@@ -16,7 +16,5 @@ Thumbs.db
 # Local binaries & build scripts
 /bin/
 build*.bat
-resume.tex
-resume-*.tex
-resume-*.pdf
-Tharunkumar*.pdf
+# LaTeX source files
+*.tex
