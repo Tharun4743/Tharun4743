@@ -43,6 +43,50 @@
 
 ---
 
+## Existing Solutions & Critical Gaps
+
+- **Static Profile READMEs**: Conventional GitHub profile READMEs rely on manually updated markdown or static badges that quickly go stale and fail to reflect ongoing engineering activity.
+- **External Third-Party Widget Dependencies**: Many profile visualizers depend on external hosted services or third-party Actions that can rate-limit, break, or lack theme-aware light/dark SVG outputs.
+- **Fragmented Career & Engineering Artifacts**: Resumes, project catalogs, and engineering standards are often scattered across disconnected links rather than organized alongside live contribution telemetry.
+
+---
+
+## Proposed Solution
+
+`Tharun4743` unifies automated GitHub contribution telemetry with a structured engineering showcase and recruiter dossier:
+
+- **Scheduled 3-Cycle Telemetry Sync**: `.github/workflows/unified-profile-sync.yml` runs on a 3-cycle daily schedule (`03:30`, `13:00`, and `17:00 UTC`) to keep profile visuals current.
+- **Self-Hosted SVG & 3D Skyline Pipeline**: Combines `scripts/generate-snake.js` (querying GitHub's GraphQL `contributionsCollection` API for light/dark animated SVGs) with `Tharun4743/github-profile-visualizer@v1` for the `ocean-light` 3D contribution skyline.
+- **Centralized Career & Governance Vault**: Pairs live visuals with `RESUME.md`, role-specific materials in `resume/`, and engineering documentation across `docs/` and `autonomous-engine/`.
+
+---
+
+## Technical Approach & System Architecture
+
+```mermaid
+flowchart TD
+    Cron["GitHub Actions Cron (03:30, 13:00, 17:00 UTC)"] --> Workflow[".github/workflows/unified-profile-sync.yml"]
+    Workflow --> Snake["scripts/generate-snake.js (Node.js 20)"]
+    Workflow --> Telemetry["scripts/sync-telemetry.js"]
+    Workflow --> Visualizer["Tharun4743/github-profile-visualizer@v1"]
+    Snake --> GraphQL["GitHub GraphQL contributionsCollection API"]
+    GraphQL --> SnakeSVG["assets/github-contribution-grid-snake.svg & dark.svg"]
+    Visualizer --> SkylineSVG["assets/profile-3d-ocean-light.svg"]
+    SnakeSVG --> README["README.md Showcase"]
+    SkylineSVG --> README
+    Docs["RESUME.md, resume/, docs/, autonomous-engine/"] --> README
+```
+
+---
+
+## Impact
+
+- **Always-Current Engineering Presence**: Automated 3-cycle commits keep the 3D contribution skyline and 365-day contribution snake synchronized with GitHub activity without manual intervention.
+- **Zero-External-Hosting Resilience**: Self-hosted Node.js SVG generation and committed `assets/` SVGs ensure reliable rendering across light and dark GitHub themes.
+- **Recruiter-Ready Technical Dossier**: Consolidates live contribution telemetry, verified career credentials (`RESUME.md`, `resume/`), and engineering documentation (`docs/`) in one repository.
+
+---
+
 ## Key Features
 
 - **Automated 3-Cycle Profile Telemetry**: Scheduled GitHub Actions workflow (`.github/workflows/unified-profile-sync.yml`) executes morning, evening, and night IST sync cycles (`03:30`, `13:00`, and `17:00 UTC`) to refresh visualizers and commit updated SVGs automatically.
