@@ -1,157 +1,196 @@
 <div align="center">
 
-# Tharun4743 — GitHub Profile & Engineering Showcase
+# Hi, I'm Tharunkumar K 👋
 
-**Full-Stack Developer & AI Application Developer portfolio showcasing flagship systems, automated contribution telemetry, and verified career credentials.**
+### 🚀 Full-Stack Systems Engineer · AI/ML Developer · B.Tech IT @ VSBEC
+
+<p align="center">
+  🎓 <b>B.Tech in Information Technology</b> at <a href="https://vsbec.com"><b>V.S.B. Engineering College, Karur</b></a> (2024–2028 · CGPA 8.5)<br/>
+  📍 <b>Dharapuram, India</b> · 🟢 <b>Open to 2027 SWE &amp; AI Research Internships</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Full--Stack_%26_AI_Systems-0284c7?style=for-the-badge" alt="Focus Full-Stack and AI Systems" />
+  <img src="https://img.shields.io/badge/Code_Thugs_2K26-1st_Place_Winner-ffd700?style=for-the-badge" alt="Code Thugs 2K26 1st Place Winner" />
+  <img src="https://img.shields.io/badge/SIH_2025_%26_2026-Top_50_Nominee-10b981?style=for-the-badge" alt="SIH 2025 and 2026 Top 50" />
+</p>
 
 <p align="center">
   <a href="https://tharunkumark4743.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="RESUME.md"><img src="https://img.shields.io/badge/Career_Dossier-181717?style=for-the-badge&logo=googledocs&logoColor=white" alt="Career Dossier" /></a>
-  <a href="https://github.com/Tharun4743"><img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" /></a>
-  <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js_20-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js 20" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Proprietary-DC2626?style=for-the-badge" alt="Proprietary License" /></a>
+  <a href="RESUME.md"><img src="https://img.shields.io/badge/Resume-181717?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" /></a>
+  <a href="https://www.linkedin.com/in/tharunkumark4743"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/Tharunkumar__K/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+  <a href="mailto:tharunkumark42007@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 </div>
 
 ---
 
-## Visual Preview
+## ⚡ Experience & Highlights
+
+* 💼 **Engineering Internships:** Pega System Developer Intern at **Pegasystems × SmartBridge** (60-Hour NIP); Full-Stack Engineering Intern at **Neura Global**; Software Development Intern at **Infosys Springboard**.
+* 🏆 **Hackathon Honours:** 1st Place (*Code Thugs 2K26*); 3rd Prize (*Neural Minds AI/ML Hackathon*); National Finalist (*Odoo × NMIT Bangalore 2026* & *India Innovates 2026*); 2× Top 50 Nominee (*Smart India Hackathon 2025 & 2026*).
+* 🎓 **Campus Leadership:** IT Department Student Coordinator & SIH Coordinator (*VSBEC*); GeeksforGeeks Campus Mantri 2026.
+
+---
+
+## 🚀 Featured Flagship Projects
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚡ <a href="https://github.com/Tharun4743/GOAT-CE">GOAT Code Editor (GOAT-CE)</a></h3>
+      <img src="https://img.shields.io/badge/🥇_Code_Thugs_2K26-1st_Place_National_Winner-F59E0B?style=flat-square" alt="1st Place" /><br/><br/>
+      Real-time collaborative cloud IDE with <b>WebRTC peer voice mesh</b>, <b>13+ language</b> Piston sandbox &amp; AI pair-programming.<br/><br/>
+      <sub><b>Stack:</b> <code>React 19</code> <code>Monaco</code> <code>Socket.IO</code> <code>WebRTC</code> <code>Express</code> <code>PostgreSQL</code></sub><br/><br/>
+      <a href="https://github.com/Tharun4743/GOAT-CE"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+      <a href="https://goatcode-editor.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=render&logoColor=white" alt="Live Demo" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏛️ <a href="https://github.com/Tharun4743/taskmanager">VSBEC IT Vault (TaskManager)</a></h3>
+      <img src="https://img.shields.io/badge/🏆_SIH_2026-Top_50_Nominee_·_365+_Users-0284C7?style=flat-square" alt="SIH 2026 Top 50" /><br/><br/>
+      Academic portal serving <b>365+ daily students</b> with live LeetCode/GitHub sync, <b>proctored Monaco IDE</b> &amp; Telegram alerts.<br/><br/>
+      <sub><b>Stack:</b> <code>React 19</code> <code>Vite</code> <code>Express</code> <code>PostgreSQL</code> <code>Monaco</code> <code>Judge0 CE</code></sub><br/><br/>
+      <a href="https://github.com/Tharun4743/taskmanager"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+      <a href="https://taskmanagervsbec.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+      <a href="https://t.me/IT_TaskManager_Alerts_bot"><img src="https://img.shields.io/badge/Bot-@IT__TaskManager__Alerts__bot-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Bot" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔍 <a href="https://github.com/Tharun4743/findora-ai">FINDORA AI</a></h3>
+      <img src="https://img.shields.io/badge/🥉_Neural_Minds_AI-3rd_Prize_Winner-8B5CF6?style=flat-square" alt="3rd Prize" /><br/><br/>
+      Campus lost &amp; found AI with <b>6-signal multimodal matching</b>, zero-knowledge claim verification &amp; GPS watermarking.<br/><br/>
+      <sub><b>Stack:</b> <code>React 19</code> <code>Express</code> <code>Supabase</code> <code>Gemini AI</code> <code>Telegram Bot</code></sub><br/><br/>
+      <a href="https://github.com/Tharun4743/findora-ai"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+      <a href="https://findoravsbec.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏢 <a href="https://github.com/Tharun4743/WorkSuite-HRMS">Work Suite HRMS (Dayflow)</a></h3>
+      <img src="https://img.shields.io/badge/🏅_Odoo_×_NMIT_2026-National_Finalist-EC4899?style=flat-square" alt="National Finalist" /><br/><br/>
+      Enterprise HR &amp; payroll suite automating <b>tax-compliant payslips</b>, 2-step OTP onboarding &amp; multi-tier leave approvals.<br/><br/>
+      <sub><b>Stack:</b> <code>React</code> <code>Express</code> <code>PostgreSQL</code> <code>Brevo</code> <code>jsPDF</code></sub><br/><br/>
+      <a href="https://github.com/Tharun4743/WorkSuite-HRMS"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+      <a href="https://worksuite-hrms.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=render&logoColor=white" alt="Live Demo" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎓 <a href="https://github.com/Tharun4743/CampusConnect">CampusConnect</a></h3>
+      <img src="https://img.shields.io/badge/💼_Neura_Global-Internship_Flagship-0EA5E9?style=flat-square" alt="Internship Flagship" /><br/><br/>
+      Placement platform cutting <b>manual auditing by 80%</b> with live Socket.IO funnels, Gemini ATS scoring &amp; OAuth 2.0.<br/><br/>
+      <sub><b>Stack:</b> <code>React 19</code> <code>Express</code> <code>Socket.IO</code> <code>Supabase</code> <code>Gemini AI</code></sub><br/><br/>
+      <a href="https://github.com/Tharun4743/CampusConnect"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+      <a href="https://campusconnect-yg4h.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=render&logoColor=white" alt="Live Demo" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛡️ <a href="https://github.com/Tharun4743/SecureMailScope">SecureMailScope</a></h3>
+      <img src="https://img.shields.io/badge/🔐_Security_Engine-Live_&_MV3_Extension-14B8A6?style=flat-square" alt="Security Engine" /><br/><br/>
+      Audits SPF, DKIM, DMARC, STARTTLS &amp; PCAPs with an <b>Ollama AI advisor</b>; verified by <b>44 automated pytest suites</b>.<br/><br/>
+      <sub><b>Stack:</b> <code>Python</code> <code>FastAPI</code> <code>OpenSSL</code> <code>Ollama</code> <code>Chrome/Edge MV3</code></sub><br/><br/>
+      <a href="https://github.com/Tharun4743/SecureMailScope"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+      <a href="https://tkmail.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 <a href="https://github.com/Tharun4743/TK-Vault">TK-Vault (AURA)</a></h3>
+      <img src="https://img.shields.io/badge/🔒_Air--Gapped_AI-Offline_Multimodal_RAG-6366F1?style=flat-square" alt="Offline RAG" /><br/><br/>
+      <b>100% offline</b> document intelligence engine pairing Java Okapi BM25 search &amp; PDFBox with a custom PyTorch Transformer.<br/><br/>
+      <sub><b>Stack:</b> <code>Java 17</code> <code>Spring Boot</code> <code>PyTorch</code> <code>SQLite</code> <code>React</code></sub><br/><br/>
+      <a href="https://github.com/Tharun4743/TK-Vault"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 <a href="https://github.com/Tharun4743/github-profile-visualizer">GitHub Profile Visualizer</a></h3>
+      <img src="https://img.shields.io/badge/⚙️_GitHub_Marketplace-Published_Action-4F46E5?style=flat-square" alt="Marketplace Action" /><br/><br/>
+      Zero-browser Node.js Action &amp; CLI generating <b>14-in-1 isometric 3D contribution skylines</b> &amp; developer telemetry SVGs.<br/><br/>
+      <sub><b>Stack:</b> <code>Node.js</code> <code>GitHub Actions</code> <code>Pure SVG Engine</code></sub><br/><br/>
+      <a href="https://github.com/Tharun4743/github-profile-visualizer"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+      <a href="https://github.com/marketplace/actions/github-profile-visualizer"><img src="https://img.shields.io/badge/Marketplace-6366F1?style=flat-square&logo=githubactions&logoColor=white" alt="Marketplace" /></a>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <sub><b>More Systems:</b>
+    <a href="https://github.com/Tharun4743/SmartHelmet-IoT">Smart Helmet IoT (SIH 2025 Top 50)</a> ·
+    <a href="https://github.com/Tharun4743/TK_CodeStudio">TK Code Studio</a> ·
+    <a href="https://github.com/Tharun4743/FieldSync">FieldSync PWA</a> ·
+    <a href="https://github.com/Tharun4743/Bus-attendance">Bus-attendance</a> ·
+    <a href="https://github.com/Tharun4743/Tharun-s-Chatbox">Techy Tharun's Chatbox</a>
+  </sub>
+</p>
+
+---
+
+## 🛠️ Tech Stack
+
+<p>
+  <img src="https://img.shields.io/badge/Java_17-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 17" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python_3.11+-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C_%2F_C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C and C++" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React 19" />
+  <img src="https://img.shields.io/badge/Next.js_15-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 15" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS_v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
+  <img src="https://img.shields.io/badge/Node.js_%26_Express-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js and Express" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Spring_Boot_3.3-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot 3.3" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=neon&logoColor=black" alt="Neon" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Socket.IO_%26_WebRTC-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO and WebRTC" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/Ollama-18181B?style=flat-square" alt="Ollama" />
+  <img src="https://img.shields.io/badge/OpenSSL_%2F_WebAuthn-047857?style=flat-square" alt="OpenSSL and WebAuthn" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Vercel_%26_Render-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel and Render" />
+</p>
+
+---
+
+## 📊 Engineering Telemetry
 
 <div align="center">
 
 <!-- 3D Contribution Skyline (Hero Visual) -->
 <a href="https://github.com/marketplace/actions/github-profile-visualizer">
-  <img src="assets/profile-3d-ocean-light.svg" width="100%" alt="3D Contribution Skyline — Tharun4743" />
+  <img src="assets/profile-3d-ocean-light.svg" width="100%" alt="3D Contribution City" />
 </a>
 
 <br/><br/>
 
-### 365-Day Contribution Snake
+### 🐍 365-Day Contribution Snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/github-contribution-grid-snake.svg">
-  <img alt="GitHub Contribution Snake — Tharun4743" src="assets/github-contribution-grid-snake.svg" width="100%" />
+  <img alt="GitHub Contribution Snake" src="assets/github-contribution-grid-snake.svg" width="100%" />
 </picture>
 
 <br/><br/>
 
 [![Profile Views](https://hits.sh/github.com/Tharun4743.svg?style=for-the-badge&label=PROFILE+VIEWS&color=0284c7)](https://hits.sh/github.com/Tharun4743/)
 
+
 </div>
 
----
-
-## Existing Solutions & Critical Gaps
-
-- **Static Profile READMEs**: Conventional GitHub profile READMEs rely on manually updated markdown or static badges that quickly go stale and fail to reflect ongoing engineering activity.
-- **External Third-Party Widget Dependencies**: Many profile visualizers depend on external hosted services or third-party Actions that can rate-limit, break, or lack theme-aware light/dark SVG outputs.
-- **Fragmented Career & Engineering Artifacts**: Resumes, project catalogs, and engineering standards are often scattered across disconnected links rather than organized alongside live contribution telemetry.
-
----
-
-## Proposed Solution
-
-`Tharun4743` unifies automated GitHub contribution telemetry with a structured engineering showcase and recruiter dossier:
-
-- **Scheduled 3-Cycle Telemetry Sync**: `.github/workflows/unified-profile-sync.yml` runs on a 3-cycle daily schedule (`03:30`, `13:00`, and `17:00 UTC`) to keep profile visuals current.
-- **Self-Hosted SVG & 3D Skyline Pipeline**: Combines `scripts/generate-snake.js` (querying GitHub's GraphQL `contributionsCollection` API for light/dark animated SVGs) with `Tharun4743/github-profile-visualizer@v1` for the `ocean-light` 3D contribution skyline.
-- **Centralized Career & Governance Vault**: Pairs live visuals with `RESUME.md`, role-specific materials in `resume/`, and engineering documentation across `docs/` and `autonomous-engine/`.
-
----
-
-## Technical Approach & System Architecture
-
-```mermaid
-flowchart TD
-    Cron["GitHub Actions Cron (03:30, 13:00, 17:00 UTC)"] --> Workflow[".github/workflows/unified-profile-sync.yml"]
-    Workflow --> Snake["scripts/generate-snake.js (Node.js 20)"]
-    Workflow --> Telemetry["scripts/sync-telemetry.js"]
-    Workflow --> Visualizer["Tharun4743/github-profile-visualizer@v1"]
-    Snake --> GraphQL["GitHub GraphQL contributionsCollection API"]
-    GraphQL --> SnakeSVG["assets/github-contribution-grid-snake.svg & dark.svg"]
-    Visualizer --> SkylineSVG["assets/profile-3d-ocean-light.svg"]
-    SnakeSVG --> README["README.md Showcase"]
-    SkylineSVG --> README
-    Docs["RESUME.md, resume/, docs/, autonomous-engine/"] --> README
-```
-
----
-
-## Impact
-
-- **Always-Current Engineering Presence**: Automated 3-cycle commits keep the 3D contribution skyline and 365-day contribution snake synchronized with GitHub activity without manual intervention.
-- **Zero-External-Hosting Resilience**: Self-hosted Node.js SVG generation and committed `assets/` SVGs ensure reliable rendering across light and dark GitHub themes.
-- **Recruiter-Ready Technical Dossier**: Consolidates live contribution telemetry, verified career credentials (`RESUME.md`, `resume/`), and engineering documentation (`docs/`) in one repository.
-
----
-
-## Key Features
-
-- **Automated 3-Cycle Profile Telemetry**: Scheduled GitHub Actions workflow (`.github/workflows/unified-profile-sync.yml`) executes morning, evening, and night IST sync cycles (`03:30`, `13:00`, and `17:00 UTC`) to refresh visualizers and commit updated SVGs automatically.
-- **Self-Hosted Contribution Snake Engine**: Zero-external-action Node.js SVG generator (`scripts/generate-snake.js`) queries GitHub's GraphQL `contributionsCollection` API and renders animated boustrophedon CSS-keyframe light and dark snakes (`assets/github-contribution-grid-snake.svg` and `assets/github-contribution-grid-snake-dark.svg`).
-- **Isometric 3D Skyline Integration**: Integrates the published `Tharun4743/github-profile-visualizer@v1` GitHub Action to render the `ocean-light` 3D contribution city (`assets/profile-3d-ocean-light.svg`) directly in `assets/`.
-- **Centralized Recruiter Dossier & Resume Vault**: Maintains a structured engineering dossier (`RESUME.md`) alongside role-specific resume PDFs and LaTeX materials under `resume/` (`resume/README.md`).
-- **Engineering Governance & Documentation Suite**: Organizes architecture manifestos, API design guidelines, coding standards, testing strategy, project catalog, and honors records across `docs/` and `autonomous-engine/`.
-
----
-
-## Tech Stack
-
-| Layer | Technologies & Artifacts |
-| :--- | :--- |
-| **CI/CD & Automation** | GitHub Actions (`.github/workflows/unified-profile-sync.yml`), Cron Triggers, `Tharun4743/github-profile-visualizer@v1` |
-| **Telemetry Scripts** | Node.js 20 (`scripts/generate-snake.js`, `scripts/sync-telemetry.js`), GitHub GraphQL API |
-| **Visual Rendering** | Pure SVG & CSS Keyframe Animations (`assets/profile-3d-ocean-light.svg`, `assets/github-contribution-grid-snake*.svg`) |
-| **Documentation & Career Assets** | GitHub-Flavored Markdown (`README.md`, `RESUME.md`, `docs/`), LaTeX & PDF Resumes (`resume/`), Schema.org Microdata |
-| **Repository Standards** | `.editorconfig`, `.gitignore`, ShellCheck configuration (`autonomous-engine/.shellcheckrc`) |
-
----
-
-## Author & Links
-
-<table border="0" itemscope itemtype="https://schema.org/Person">
-  <tr>
-    <td width="130" align="center" valign="middle">
-      <img src="https://github.com/Tharun4743.png" width="105" style="border-radius: 6px;" alt="Tharunkumar K — Full Stack Developer & AI Systems Engineer at V.S.B. Engineering College" title="Tharunkumar K — V.S.B. Engineering College (VSBEC)" itemprop="image" />
-    </td>
-    <td>
-      <h3 itemprop="name">Tharunkumar K</h3>
-      <p>
-        <b itemprop="jobTitle">Full-Stack Systems Engineer &amp; AI/ML Developer</b> | <b>V.S.B. Engineering College (VSBEC)</b><br/>
-        🎓 <b>B.Tech in Information Technology</b> — <b>V.S.B. Engineering College, Karur</b> (Batch 2024–2028)<br/>
-        💼 <b>Full-Stack Engineering Intern</b> — <b>Neura Global</b> (Certificate ID: <code>NG/SIP/2026/015</code>) · <b>Software Intern</b> — <b>Infosys Springboard</b><br/>
-        🏆 <b>1st Place Winner</b> — <b>Code Thugs 2K26</b> | 🥉 <b>3rd Prize</b> — <b>Neural Minds AI/ML Hackathon</b><br/>
-        🇮🇳 <b>National Finalist</b> — <b>Odoo × NMIT 2026 &amp; India Innovates 2026</b> | 🚀 <b>SIH 2025 &amp; 2026 Top 50 Nominee</b>
-      </p>
-      <p>
-        🚀 <b>Flagship Engineering Systems:</b><br/>
-        • ⚡ <b>GOAT Code Editor (GOAT-CE)</b> — Real-Time Collaborative Web IDE, WebRTC Voice Mesh &amp; AI &nbsp;<a href="https://github.com/Tharun4743/GOAT-CE"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>&nbsp;<a href="https://goatcode-editor.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a><br/>
-        • 🏛️ <b>VSBEC IT Vault (TaskManager)</b> — Institutional Task Governance, Coding Sandbox &amp; LeetCode/GitHub Sync &nbsp;<a href="https://github.com/Tharun4743/taskmanager"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>&nbsp;<a href="https://taskmanagervsbec.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a><br/>
-        <a href="https://tharunkumark4743.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0284c7?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>&nbsp;
-        <a href="https://github.com/Tharun4743"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>&nbsp;
-        <a href="https://www.linkedin.com/in/tharunkumark4743"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
-        <a href="https://leetcode.com/u/Tharunkumar__K/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode" /></a>&nbsp;
-        <a href="mailto:tharunkumark42007@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-      </p>
-    </td>
-  </tr>
-</table>
-
----
-
-## License
-
-Copyright © 2026 **Tharunkumar K**. All Rights Reserved.  
-This repository is governed by a **Proprietary & Confidential License** — see [LICENSE](LICENSE) for full terms and restrictions.
-
-<!--
-SEO & Recruiter Metadata:
-Repository: Tharun4743 (https://github.com/Tharun4743/Tharun4743)
-Author: Tharunkumar K — Full-Stack Systems Engineer & AI/ML Developer
-Institution: V.S.B. Engineering College (VSBEC), Karur (B.Tech IT, 2024–2028)
-Focus Areas: Full-Stack Engineering, AI/ML Systems, Real-Time Web Applications, GitHub Actions Automation, SVG Contribution Telemetry
-Key Achievements: 1st Place Code Thugs 2K26, 3rd Prize Neural Minds AI/ML Hackathon, Odoo x NMIT 2026 & India Innovates 2026 National Finalist, SIH 2025 & 2026 Top 50 Nominee
-Flagship Systems: GOAT-CE, VSBEC IT Vault (TaskManager), FINDORA AI, Work Suite HRMS, CampusConnect, SecureMailScope, TK-Vault (AURA), GitHub Profile Visualizer
--->
+<!-- Canonical profile README synced via .github/workflows/unified-profile-sync.yml -->
