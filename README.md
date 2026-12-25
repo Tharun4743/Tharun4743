@@ -31,25 +31,32 @@
 
 ### 💼 Internships
 
-| Role | Organization |
-| :--- | :--- |
-| Full-Stack Engineering Intern | **Neura Global** |
-| Software Development Intern | **Infosys Springboard** |
+| Role | Organization | Certificate |
+| :--- | :--- | :--- |
+| Full-Stack Engineering Intern | **Neura Global** | [View Certificate](https://drive.google.com/file/d/1rYNZ7P2eGN5jlS-jSAdzYetKOTAOUYJU/view?usp=sharing) |
+| Software Development Intern | **Infosys Springboard** | [View Certificate](https://drive.google.com/file/d/1Q9M6APOGYKO0_jYrKBAO4fAwTFEZJigy/view?usp=sharing) |
 
 ### 🏆 Hackathons & Achievements
 
-| Recognition | Event |
-| :--- | :--- |
-| 🥇 1st Place | **Code Thugs 2K26** |
-| 🥉 3rd Prize | **Neural Minds AI Hackathon 2026** |
-| 🏆 2× Top 50 Nominee | **Smart India Hackathon 2025 & 2026** |
-| 🏅 National Finalist | **Odoo × NMIT 2026** & **India Innovates 2026** |
+| Recognition | Event | Certificate |
+| :--- | :--- | :--- |
+| 🥇 1st Place | **Code Thugs 2K26** | [View Certificate](https://drive.google.com/file/d/1RM_8iWXypnQ0CvaeaCzXWX5uVw4A0VLd/view?usp=sharing) |
+| 🥉 3rd Prize | **Neural Minds AI Hackathon 2026** | [View Certificate](https://drive.google.com/file/d/1mI8bbUEFykJpHsZlhoF9bNw83lBxEfJ8/view?usp=sharing) |
+| 🏆 2× Top 50 Nominee | **Smart India Hackathon 2025 & 2026** | — |
+| 🏅 National Finalist | **Odoo × NMIT 2026** & **India Innovates 2026** | — |
 
 ### 🎓 Leadership
 
 - **IT Department Student Coordinator** — V.S.B. Engineering College (VSBEC)
 - **SIH Coordinator** — V.S.B. Engineering College (VSBEC)
 - **Campus Mantri 2026** — GeeksforGeeks
+
+### 📜 Certifications
+
+| Credential | Issuer | Certificate |
+| :--- | :--- | :--- |
+| **Salesforce Virtual Internship** | Salesforce × SmartBridge | [View Certificate](https://drive.google.com/file/d/1IgkTkYQ-dfhashY-7-R6soyY7YQhw4zI/view?usp=sharing) |
+| **Introduction to IoT** | Cisco Networking Academy | [View Certificate](https://drive.google.com/file/d/1rJiIT-EYdKBf7gdbtMD8IhTjrU4ICOv_/view?usp=sharing) |
 
 ---
 
