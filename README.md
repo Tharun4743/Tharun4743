@@ -59,9 +59,26 @@
       <a href="https://t.me/IT_TaskManager_Alerts_bot"><img src="https://img.shields.io/badge/Bot-Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Bot" /></a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚌 <a href="https://github.com/Tharun4743/Bus-attendance">Bus-attendance</a></h3>
+      <img src="https://img.shields.io/badge/Fleet_Analytics-Realtime_PWA-10B981?style=flat-square" alt="PWA" /><br/><br/>
+      Real-time college bus attendance &amp; fleet analytics PWA with passwordless <b>FIDO2 WebAuthn</b>.<br/><br/>
+      <sub><code>React 18</code> <code>TypeScript</code> <code>Supabase Realtime</code> <code>FIDO2 WebAuthn</code></sub><br/><br/>
+      <a href="https://github.com/Tharun4743/Bus-attendance"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+      <a href="https://vsbecbus.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🪞 <a href="https://github.com/Tharun4743/TK_lens">TK_lens (Vizora)</a></h3>
+      <img src="https://img.shields.io/badge/AR_Canvas-AI_Surface_Detection-EC4899?style=flat-square" alt="Virtual Showroom" /><br/><br/>
+      Vizora virtual showroom platform with <b>AR Canvas</b> &amp; <b>AI surface detection</b>.<br/><br/>
+      <sub><code>Java 21</code> <code>Spring Boot 3</code> <code>PostgreSQL</code> <code>AR Canvas</code></sub><br/><br/>
+      <a href="https://github.com/Tharun4743/TK_lens"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+    </td>
+  </tr>
 </table>
 
-### 🤖 AI / ML & RAG Systems
+### 🤖 AI / ML, RAG & Agentic Systems
 
 <table width="100%">
   <tr>
@@ -81,28 +98,24 @@
       <a href="https://findoravsbec.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
     </td>
   </tr>
-</table>
-
-### 🚌 Fleet & Campus PWA &nbsp;·&nbsp; 🧩 Developer Tools
-
-<table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <sub><b>🚌 FULL-STACK PWA &amp; FLEET ANALYTICS</b></sub>
-      <h3>🚌 <a href="https://github.com/Tharun4743/Bus-attendance">Bus-attendance</a></h3>
-      <img src="https://img.shields.io/badge/Fleet_Analytics-Realtime_PWA-10B981?style=flat-square" alt="PWA" /><br/><br/>
-      Real-time college bus attendance &amp; fleet analytics PWA with passwordless <b>FIDO2 WebAuthn</b>.<br/><br/>
-      <sub><code>React 18</code> <code>TypeScript</code> <code>Supabase Realtime</code> <code>FIDO2 WebAuthn</code></sub><br/><br/>
-      <a href="https://github.com/Tharun4743/Bus-attendance"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
-      <a href="https://vsbecbus.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <sub><b>🧩 DEVELOPER TOOLS &amp; IDE EXTENSION</b></sub>
+      <sub><b>🤖 AI CODING AGENT</b></sub>
       <h3>🧑‍✈️ <a href="https://github.com/Tharun4743/TharunPilot">TharunPilot</a></h3>
       <img src="https://img.shields.io/badge/VS_Code_%26_Antigravity-AI_Coding_Agent-0EA5E9?style=flat-square" alt="IDE Extension" /><br/><br/>
       Lightweight Antigravity-style AI coding agent extension with <b>Ctrl+I inline diff</b>, streaming tools &amp; <code>SKILL.md</code> support.<br/><br/>
       <sub><code>TypeScript</code> <code>VS Code API</code> <code>Streaming Tools</code> <code>SKILL.md</code></sub><br/><br/>
       <a href="https://github.com/Tharun4743/TharunPilot"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+      <a href="https://open-vsx.org/vscode/item?itemName=Tharun4743.tharun"><img src="https://img.shields.io/badge/Open_VSX-C160EF?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Open VSX" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <sub><b>🔐 CYBERSECURITY &amp; AI</b></sub>
+      <h3>🛡️ <a href="https://github.com/Tharun4743/SecureMailScope">SecureMailScope</a></h3>
+      <img src="https://img.shields.io/badge/FastAPI_%2B_MV3-Security_Posture-14B8A6?style=flat-square" alt="Security Engine" /><br/><br/>
+      AI-assisted cryptographic security posture assessment for email with a FastAPI backend &amp; MV3 extension.<br/><br/>
+      <sub><code>Python</code> <code>FastAPI</code> <code>OpenSSL</code> <code>Ollama</code> <code>MV3 Extension</code></sub><br/><br/>
+      <a href="https://github.com/Tharun4743/SecureMailScope"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+      <a href="https://tkmail.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
     </td>
   </tr>
 </table>
@@ -124,30 +137,6 @@
       Consented IoT telematics &amp; fair behavioural actuarial insurance pricing.<br/><br/>
       <sub><code>TypeScript</code> <code>IoT Telematics</code></sub><br/><br/>
       <a href="https://github.com/Tharun4743/insurevsb"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
-    </td>
-  </tr>
-</table>
-
-### 🔐 Cybersecurity &nbsp;·&nbsp; 🥽 AR / Spatial Web
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <sub><b>🔐 CYBERSECURITY</b></sub>
-      <h3>🛡️ <a href="https://github.com/Tharun4743/SecureMailScope">SecureMailScope</a></h3>
-      <img src="https://img.shields.io/badge/FastAPI_%2B_MV3-Security_Posture-14B8A6?style=flat-square" alt="Security Engine" /><br/><br/>
-      AI-assisted cryptographic security posture assessment for email with a FastAPI backend &amp; MV3 extension.<br/><br/>
-      <sub><code>Python</code> <code>FastAPI</code> <code>OpenSSL</code> <code>Ollama</code> <code>MV3 Extension</code></sub><br/><br/>
-      <a href="https://github.com/Tharun4743/SecureMailScope"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
-      <a href="https://tkmail.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <sub><b>🥽 AR / SPATIAL WEB &amp; CV</b></sub>
-      <h3>🪞 <a href="https://github.com/Tharun4743/TK_lens">TK_lens (Vizora)</a></h3>
-      <img src="https://img.shields.io/badge/AR_Canvas-AI_Surface_Detection-EC4899?style=flat-square" alt="Virtual Showroom" /><br/><br/>
-      Vizora virtual showroom platform with <b>AR Canvas</b> &amp; <b>AI surface detection</b>.<br/><br/>
-      <sub><code>Java 21</code> <code>Spring Boot 3</code> <code>PostgreSQL</code> <code>AR Canvas</code></sub><br/><br/>
-      <a href="https://github.com/Tharun4743/TK_lens"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
     </td>
   </tr>
 </table>
