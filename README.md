@@ -29,7 +29,7 @@
 
 ## ⚡ Experience & Highlights
 
-* 💼 **Engineering Internships:** Pega System Developer Intern at **Pegasystems × SmartBridge** (60-Hour NIP); Full-Stack Engineering Intern at **Neura Global**; Software Development Intern at **Infosys Springboard**.
+* 💼 **Engineering Internships:** Full-Stack Engineering Intern at **Neura Global**; Software Development Intern at **Infosys Springboard**.
 * 🏆 **Hackathon Honours:** 1st Place (*Code Thugs 2K26*); 3rd Prize (*Neural Minds AI/ML Hackathon*); National Finalist (*Odoo × NMIT Bangalore 2026* & *India Innovates 2026*); 2× Top 50 Nominee (*Smart India Hackathon 2025 & 2026*).
 * 🎓 **Campus Leadership:** IT Department Student Coordinator & SIH Coordinator (*VSBEC*); GeeksforGeeks Campus Mantri 2026.
 
@@ -154,8 +154,7 @@
     <a href="https://github.com/Tharun4743/CampusConnect">CampusConnect</a> ·
     <a href="https://github.com/Tharun4743/github-profile-visualizer">GitHub Profile Visualizer</a> ·
     <a href="https://github.com/Tharun4743/TK_CodeStudio">TK Code Studio</a> ·
-    <a href="https://github.com/Tharun4743/FieldSync">FieldSync PWA</a> ·
-    <a href="https://github.com/Tharun4743/Tharun-s-Chatbox">Techy Tharun's Chatbox</a>
+    <a href="https://github.com/Tharun4743/FieldSync">FieldSync PWA</a>
   </sub>
 </p>
 
