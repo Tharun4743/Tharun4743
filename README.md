@@ -2,7 +2,7 @@
 
 # Hi, I'm Tharunkumar K 👋
 
-### 🚀 Full-Stack Systems Engineer · AI/ML Developer · B.Tech IT @ VSBEC
+### 🚀 Full-Stack Systems Engineer · AI/ML & Agentic Systems
 
 <p align="center">
   🎓 <b>B.Tech in Information Technology</b> at <a href="https://vsbec.com"><b>V.S.B. Engineering College, Karur</b></a> (2024–2028 · CGPA 8.5)<br/>
