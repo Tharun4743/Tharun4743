@@ -56,7 +56,7 @@
 | Project | Highlights | Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **🏛️ VSBEC IT Vault** | Academic task governance & sandboxed C/C++/Java/Python code evaluator — 35 PostgreSQL tables, 365+ daily active students *(🏆 SIH 2026 Top 50)* | `React 19` `Vite` `Express` `PostgreSQL` `Monaco` `Judge0 CE` | [Code](https://github.com/Tharun4743/taskmanager) · [Live](https://taskmanagervsbec.vercel.app/) · [Bot](https://t.me/IT_TaskManager_Alerts_bot) |
-| **🚌 Bus-attendance** | Real-time college bus attendance & fleet analytics PWA with passwordless FIDO2 WebAuthn | `React 18` `TypeScript` `Supabase Realtime` `FIDO2 WebAuthn` | [Code](https://github.com/Tharun4743/Bus-attendance) |
+| **🚌 Bus-attendance** | Real-time college bus attendance & fleet analytics PWA with passwordless FIDO2 WebAuthn | `React 18` `TypeScript` `Supabase Realtime` `FIDO2 WebAuthn` | [Code](https://github.com/Tharun4743/Bus-attendance) · [Live](https://vsbecbus.vercel.app/) |
 | **🪞 TK_lens (Vizora)** | Virtual showroom platform with AR Canvas & AI surface detection | `Java 21` `Spring Boot 3` `PostgreSQL` `AR Canvas` `AI Surface Detection` | [Code](https://github.com/Tharun4743/TK_lens) |
 
 ### 🔐 Cybersecurity
