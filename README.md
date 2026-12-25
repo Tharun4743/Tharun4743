@@ -39,38 +39,116 @@
 
 ### 🤖 AI / ML & RAG Systems
 
-| Project | Highlights | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **🧠 AURA** | 100% offline air-gapped multimodal RAG workstation *(SIH 2025 PS-25231)* | `Java 21` `Spring Boot 3` `React 19` `SQLite` `Ollama` `Electron` | [Code](https://github.com/Tharun4743/AURA) |
-| **🔍 Findora AI** | Campus Lost & Found visual correlation engine *(🥉 3rd Prize, Neural Minds AI Hackathon 2026)* | `React 19` `Express` `Supabase` `Gemini AI` `Vector Search` | [Code](https://github.com/Tharun4743/Findora-ai) · [Live](https://findoravsbec.vercel.app) |
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 <a href="https://github.com/Tharun4743/AURA">AURA</a></h3>
+      <img src="https://img.shields.io/badge/SIH_2025_PS--25231-Offline_Multimodal_RAG-6366F1?style=flat-square" alt="SIH 2025 PS-25231" /><br/><br/>
+      <b>100% offline</b> air-gapped multimodal RAG workstation with SQLite vector storage &amp; Ollama LLaMA 3.<br/><br/>
+      <sub><code>Java 21</code> <code>Spring Boot 3</code> <code>React 19</code> <code>SQLite</code> <code>Ollama</code> <code>Electron</code></sub><br/><br/>
+      <a href="https://github.com/Tharun4743/AURA"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔍 <a href="https://github.com/Tharun4743/Findora-ai">Findora AI</a></h3>
+      <img src="https://img.shields.io/badge/🥉_Neural_Minds_AI_2026-3rd_Prize-8B5CF6?style=flat-square" alt="3rd Prize" /><br/><br/>
+      Campus Lost &amp; Found visual correlation engine with Google Gemini &amp; vector search.<br/><br/>
+      <sub><code>React 19</code> <code>Express</code> <code>Supabase</code> <code>Gemini AI</code> <code>Vector Search</code></sub><br/><br/>
+      <a href="https://github.com/Tharun4743/Findora-ai"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+      <a href="https://findoravsbec.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+    </td>
+  </tr>
+</table>
 
 ### 🛠️ Developer Tools & Cloud IDEs
 
-| Project | Highlights | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **⚡ GOAT Code Editor** | Real-time collaborative web IDE with WebRTC P2P audio mesh & Socket.IO concurrency gating *(🥇 1st Prize, ₹5,000 at Code Thugs 2K26)* | `React 19` `Monaco` `Socket.IO` `WebRTC` `Express` `PostgreSQL` | [Code](https://github.com/Tharun4743/GOAT-CE) · [Live](https://goatcode-editor.onrender.com) |
-| **🧑‍✈️ TharunPilot** | Lightweight Antigravity-style AI coding agent extension for VS Code & Antigravity IDE (`Ctrl+I` inline diff, streaming tools, `SKILL.md` support) | `TypeScript` `VS Code API` `Streaming Tools` `SKILL.md` | [Code](https://github.com/Tharun4743/TharunPilot) |
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚡ <a href="https://github.com/Tharun4743/GOAT-CE">GOAT Code Editor</a></h3>
+      <img src="https://img.shields.io/badge/🥇_Code_Thugs_2K26-1st_Prize_·_₹5,000-F59E0B?style=flat-square" alt="1st Prize" /><br/><br/>
+      Real-time collaborative web IDE with <b>WebRTC P2P audio mesh</b> &amp; Socket.IO concurrency gating.<br/><br/>
+      <sub><code>React 19</code> <code>Monaco</code> <code>Socket.IO</code> <code>WebRTC</code> <code>Express</code> <code>PostgreSQL</code></sub><br/><br/>
+      <a href="https://github.com/Tharun4743/GOAT-CE"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+      <a href="https://goatcode-editor.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=render&logoColor=white" alt="Live Demo" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧑‍✈️ <a href="https://github.com/Tharun4743/TharunPilot">TharunPilot</a></h3>
+      <img src="https://img.shields.io/badge/VS_Code_%26_Antigravity-AI_Coding_Agent-0EA5E9?style=flat-square" alt="IDE Extension" /><br/><br/>
+      Lightweight Antigravity-style AI coding agent extension with <b>Ctrl+I inline diff</b>, streaming tools &amp; <code>SKILL.md</code> support.<br/><br/>
+      <sub><code>TypeScript</code> <code>VS Code API</code> <code>Streaming Tools</code> <code>SKILL.md</code></sub><br/><br/>
+      <a href="https://github.com/Tharun4743/TharunPilot"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+    </td>
+  </tr>
+</table>
 
-### 🌐 Full-Stack Web & Enterprise Platforms
+### 🌐 Full-Stack Web & Campus Platforms
 
-| Project | Highlights | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **🏛️ VSBEC IT Vault** | Academic task governance & sandboxed C/C++/Java/Python code evaluator — 35 PostgreSQL tables, 365+ daily active students *(🏆 SIH 2026 Top 50)* | `React 19` `Vite` `Express` `PostgreSQL` `Monaco` `Judge0 CE` | [Code](https://github.com/Tharun4743/taskmanager) · [Live](https://taskmanagervsbec.vercel.app/) · [Bot](https://t.me/IT_TaskManager_Alerts_bot) |
-| **🚌 Bus-attendance** | Real-time college bus attendance & fleet analytics PWA with passwordless FIDO2 WebAuthn | `React 18` `TypeScript` `Supabase Realtime` `FIDO2 WebAuthn` | [Code](https://github.com/Tharun4743/Bus-attendance) · [Live](https://vsbecbus.vercel.app/) |
-| **🪞 TK_lens (Vizora)** | Virtual showroom platform with AR Canvas & AI surface detection | `Java 21` `Spring Boot 3` `PostgreSQL` `AR Canvas` `AI Surface Detection` | [Code](https://github.com/Tharun4743/TK_lens) |
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏛️ <a href="https://github.com/Tharun4743/taskmanager">VSBEC IT Vault</a></h3>
+      <img src="https://img.shields.io/badge/🏆_SIH_2026-Top_50_·_365+_Students-0284C7?style=flat-square" alt="SIH 2026 Top 50" /><br/><br/>
+      Academic task governance &amp; sandboxed <b>C/C++/Java/Python</b> code evaluator with <b>35 PostgreSQL tables</b>.<br/><br/>
+      <sub><code>React 19</code> <code>Vite</code> <code>Express</code> <code>PostgreSQL</code> <code>Monaco</code> <code>Judge0 CE</code></sub><br/><br/>
+      <a href="https://github.com/Tharun4743/taskmanager"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+      <a href="https://taskmanagervsbec.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+      <a href="https://t.me/IT_TaskManager_Alerts_bot"><img src="https://img.shields.io/badge/Bot-Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Bot" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🚌 <a href="https://github.com/Tharun4743/Bus-attendance">Bus-attendance</a></h3>
+      <img src="https://img.shields.io/badge/Fleet_Analytics-Realtime_PWA-10B981?style=flat-square" alt="PWA" /><br/><br/>
+      Real-time college bus attendance &amp; fleet analytics PWA with passwordless <b>FIDO2 WebAuthn</b>.<br/><br/>
+      <sub><code>React 18</code> <code>TypeScript</code> <code>Supabase Realtime</code> <code>FIDO2 WebAuthn</code></sub><br/><br/>
+      <a href="https://github.com/Tharun4743/Bus-attendance"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+      <a href="https://vsbecbus.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+    </td>
+  </tr>
+</table>
 
-### 🔐 Cybersecurity
+### 📡 IoT, Embedded & Smart Telematics
 
-| Project | Highlights | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **🛡️ SecureMailScope** | AI-assisted cryptographic security posture assessment for email with FastAPI backend & MV3 extension | `Python` `FastAPI` `OpenSSL` `Ollama` `Chrome/Edge MV3` | [Code](https://github.com/Tharun4743/SecureMailScope) · [Live](https://tkmail.vercel.app) |
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🪖 <a href="https://github.com/Tharun4743/SmartHelmet-IoT">SmartHelmet-IoT</a></h3>
+      <img src="https://img.shields.io/badge/🏆_SIH_2025-Top_50_Nominee-F59E0B?style=flat-square" alt="SIH 2025 Top 50" /><br/><br/>
+      Dual-unit motorcycle safety mesh with <b>MQ-3 sobriety interlock</b> &amp; GPS SOS alerting.<br/><br/>
+      <sub><code>IoT</code> <code>Embedded C</code> <code>MQ-3</code> <code>GPS</code></sub><br/><br/>
+      <a href="https://github.com/Tharun4743/SmartHelmet-IoT"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🚗 <a href="https://github.com/Tharun4743/insurevsb">insurevsb</a></h3>
+      <img src="https://img.shields.io/badge/IoT_Telematics-Actuarial_Pricing-4F46E5?style=flat-square" alt="Telematics" /><br/><br/>
+      Consented IoT telematics &amp; fair behavioural actuarial insurance pricing.<br/><br/>
+      <sub><code>TypeScript</code> <code>IoT Telematics</code></sub><br/><br/>
+      <a href="https://github.com/Tharun4743/insurevsb"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+    </td>
+  </tr>
+</table>
 
-### 📡 IoT, Embedded & Telematics
+### 🔐 Cybersecurity &nbsp;·&nbsp; 🥽 AR / Spatial Web
 
-| Project | Highlights | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **🪖 SmartHelmet-IoT** | Dual-unit motorcycle safety mesh, MQ-3 sobriety interlock & GPS SOS *(🏆 SIH 2025 Top 50)* | `IoT` `Embedded C` `MQ-3` `GPS` | [Code](https://github.com/Tharun4743/SmartHelmet-IoT) |
-| **🚗 insurevsb** | Consented IoT telematics & fair behavioural actuarial insurance pricing | `TypeScript` `IoT Telematics` | [Code](https://github.com/Tharun4743/insurevsb) |
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <sub><b>🔐 CYBERSECURITY</b></sub>
+      <h3>🛡️ <a href="https://github.com/Tharun4743/SecureMailScope">SecureMailScope</a></h3>
+      <img src="https://img.shields.io/badge/FastAPI_%2B_MV3-Security_Posture-14B8A6?style=flat-square" alt="Security Engine" /><br/><br/>
+      AI-assisted cryptographic security posture assessment for email with a FastAPI backend &amp; MV3 extension.<br/><br/>
+      <sub><code>Python</code> <code>FastAPI</code> <code>OpenSSL</code> <code>Ollama</code> <code>MV3 Extension</code></sub><br/><br/>
+      <a href="https://github.com/Tharun4743/SecureMailScope"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+      <a href="https://tkmail.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <sub><b>🥽 AR / SPATIAL WEB &amp; CV</b></sub>
+      <h3>🪞 <a href="https://github.com/Tharun4743/TK_lens">TK_lens (Vizora)</a></h3>
+      <img src="https://img.shields.io/badge/AR_Canvas-AI_Surface_Detection-EC4899?style=flat-square" alt="Virtual Showroom" /><br/><br/>
+      Vizora virtual showroom platform with <b>AR Canvas</b> &amp; <b>AI surface detection</b>.<br/><br/>
+      <sub><code>Java 21</code> <code>Spring Boot 3</code> <code>PostgreSQL</code> <code>AR Canvas</code></sub><br/><br/>
+      <a href="https://github.com/Tharun4743/TK_lens"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <sub><b>More Systems:</b>
