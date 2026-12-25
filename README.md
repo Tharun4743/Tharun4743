@@ -4,7 +4,7 @@
 
 **Full-Stack Systems Engineer · AI/ML & Agentic Systems · B.Tech IT @ VSBEC**
 
-🎓 **V.S.B. Engineering College, Karur** (2024–2028 · CGPA 8.5) &nbsp;·&nbsp; 📍 **Dharapuram, India** &nbsp;·&nbsp; 🟢 **Open to 2027 SWE & AI Internships**
+🎓 **V.S.B. Engineering College, Karur** (2024–2028 · CGPA 8.5) &nbsp;·&nbsp; 📍 **Dharapuram, India**
 
 <br/>
 
