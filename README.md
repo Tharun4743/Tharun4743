@@ -60,7 +60,7 @@
 
 ---
 
-## 🚀 Featured Projects by Domain
+## 🚀 Featured Projects
 
 ### 🌐 Full-Stack Web Platforms
 
