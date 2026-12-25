@@ -20,11 +20,27 @@
 
 ## ⚡ Experience & Highlights
 
-| | |
+### 💼 Internships
+
+| Role | Organization |
 | :--- | :--- |
-| **💼 Internships** | Full-Stack Engineering Intern at **Neura Global** · Software Development Intern at **Infosys Springboard** |
-| **🏆 Hackathons** | 🥇 1st Place (*Code Thugs 2K26*) · 🥉 3rd Prize (*Neural Minds AI Hackathon 2026*) · 2× Top 50 (*Smart India Hackathon 2025 & 2026*) · National Finalist (*Odoo × NMIT 2026* & *India Innovates 2026*) |
-| **🎓 Leadership** | IT Department Student Coordinator & SIH Coordinator (*VSBEC*) · GeeksforGeeks Campus Mantri 2026 |
+| Full-Stack Engineering Intern | **Neura Global** |
+| Software Development Intern | **Infosys Springboard** |
+
+### 🏆 Hackathons & Achievements
+
+| Recognition | Event |
+| :--- | :--- |
+| 🥇 1st Place | **Code Thugs 2K26** |
+| 🥉 3rd Prize | **Neural Minds AI Hackathon 2026** |
+| 🏆 2× Top 50 Nominee | **Smart India Hackathon 2025 & 2026** |
+| 🏅 National Finalist | **Odoo × NMIT 2026** & **India Innovates 2026** |
+
+### 🎓 Leadership
+
+- **IT Department Student Coordinator** — V.S.B. Engineering College (VSBEC)
+- **SIH Coordinator** — V.S.B. Engineering College (VSBEC)
+- **Campus Mantri 2026** — GeeksforGeeks
 
 ---
 
