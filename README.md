@@ -37,6 +37,30 @@
 
 ## 🚀 Featured Projects by Domain
 
+### 🌐 Full-Stack Web & Real-Time Platforms
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚡ <a href="https://github.com/Tharun4743/GOAT-CE">GOAT Code Editor</a></h3>
+      <img src="https://img.shields.io/badge/🥇_Code_Thugs_2K26-1st_Prize_·_₹5,000-F59E0B?style=flat-square" alt="1st Prize" /><br/><br/>
+      Real-time collaborative web IDE with <b>WebRTC P2P audio mesh</b> &amp; Socket.IO concurrency gating.<br/><br/>
+      <sub><code>React 19</code> <code>Monaco</code> <code>Socket.IO</code> <code>WebRTC</code> <code>Express</code> <code>PostgreSQL</code></sub><br/><br/>
+      <a href="https://github.com/Tharun4743/GOAT-CE"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+      <a href="https://goatcode-editor.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=render&logoColor=white" alt="Live Demo" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏛️ <a href="https://github.com/Tharun4743/taskmanager">VSBEC IT Vault</a></h3>
+      <img src="https://img.shields.io/badge/🏆_SIH_2026-Top_50_·_365+_Students-0284C7?style=flat-square" alt="SIH 2026 Top 50" /><br/><br/>
+      Academic task governance &amp; sandboxed <b>C/C++/Java/Python</b> code evaluator with <b>35 PostgreSQL tables</b>.<br/><br/>
+      <sub><code>React 19</code> <code>Vite</code> <code>Express</code> <code>PostgreSQL</code> <code>Monaco</code> <code>Judge0 CE</code></sub><br/><br/>
+      <a href="https://github.com/Tharun4743/taskmanager"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+      <a href="https://taskmanagervsbec.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+      <a href="https://t.me/IT_TaskManager_Alerts_bot"><img src="https://img.shields.io/badge/Bot-Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Bot" /></a>
+    </td>
+  </tr>
+</table>
+
 ### 🤖 AI / ML & RAG Systems
 
 <table width="100%">
@@ -59,48 +83,26 @@
   </tr>
 </table>
 
-### 🛠️ Developer Tools & Cloud IDEs
+### 🚌 Fleet & Campus PWA &nbsp;·&nbsp; 🧩 Developer Tools
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3>⚡ <a href="https://github.com/Tharun4743/GOAT-CE">GOAT Code Editor</a></h3>
-      <img src="https://img.shields.io/badge/🥇_Code_Thugs_2K26-1st_Prize_·_₹5,000-F59E0B?style=flat-square" alt="1st Prize" /><br/><br/>
-      Real-time collaborative web IDE with <b>WebRTC P2P audio mesh</b> &amp; Socket.IO concurrency gating.<br/><br/>
-      <sub><code>React 19</code> <code>Monaco</code> <code>Socket.IO</code> <code>WebRTC</code> <code>Express</code> <code>PostgreSQL</code></sub><br/><br/>
-      <a href="https://github.com/Tharun4743/GOAT-CE"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
-      <a href="https://goatcode-editor.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=render&logoColor=white" alt="Live Demo" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧑‍✈️ <a href="https://github.com/Tharun4743/TharunPilot">TharunPilot</a></h3>
-      <img src="https://img.shields.io/badge/VS_Code_%26_Antigravity-AI_Coding_Agent-0EA5E9?style=flat-square" alt="IDE Extension" /><br/><br/>
-      Lightweight Antigravity-style AI coding agent extension with <b>Ctrl+I inline diff</b>, streaming tools &amp; <code>SKILL.md</code> support.<br/><br/>
-      <sub><code>TypeScript</code> <code>VS Code API</code> <code>Streaming Tools</code> <code>SKILL.md</code></sub><br/><br/>
-      <a href="https://github.com/Tharun4743/TharunPilot"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
-    </td>
-  </tr>
-</table>
-
-### 🌐 Full-Stack Web & Campus Platforms
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏛️ <a href="https://github.com/Tharun4743/taskmanager">VSBEC IT Vault</a></h3>
-      <img src="https://img.shields.io/badge/🏆_SIH_2026-Top_50_·_365+_Students-0284C7?style=flat-square" alt="SIH 2026 Top 50" /><br/><br/>
-      Academic task governance &amp; sandboxed <b>C/C++/Java/Python</b> code evaluator with <b>35 PostgreSQL tables</b>.<br/><br/>
-      <sub><code>React 19</code> <code>Vite</code> <code>Express</code> <code>PostgreSQL</code> <code>Monaco</code> <code>Judge0 CE</code></sub><br/><br/>
-      <a href="https://github.com/Tharun4743/taskmanager"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
-      <a href="https://taskmanagervsbec.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
-      <a href="https://t.me/IT_TaskManager_Alerts_bot"><img src="https://img.shields.io/badge/Bot-Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Bot" /></a>
-    </td>
-    <td width="50%" valign="top">
+      <sub><b>🚌 FULL-STACK PWA &amp; FLEET ANALYTICS</b></sub>
       <h3>🚌 <a href="https://github.com/Tharun4743/Bus-attendance">Bus-attendance</a></h3>
       <img src="https://img.shields.io/badge/Fleet_Analytics-Realtime_PWA-10B981?style=flat-square" alt="PWA" /><br/><br/>
       Real-time college bus attendance &amp; fleet analytics PWA with passwordless <b>FIDO2 WebAuthn</b>.<br/><br/>
       <sub><code>React 18</code> <code>TypeScript</code> <code>Supabase Realtime</code> <code>FIDO2 WebAuthn</code></sub><br/><br/>
       <a href="https://github.com/Tharun4743/Bus-attendance"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
       <a href="https://vsbecbus.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <sub><b>🧩 DEVELOPER TOOLS &amp; IDE EXTENSION</b></sub>
+      <h3>🧑‍✈️ <a href="https://github.com/Tharun4743/TharunPilot">TharunPilot</a></h3>
+      <img src="https://img.shields.io/badge/VS_Code_%26_Antigravity-AI_Coding_Agent-0EA5E9?style=flat-square" alt="IDE Extension" /><br/><br/>
+      Lightweight Antigravity-style AI coding agent extension with <b>Ctrl+I inline diff</b>, streaming tools &amp; <code>SKILL.md</code> support.<br/><br/>
+      <sub><code>TypeScript</code> <code>VS Code API</code> <code>Streaming Tools</code> <code>SKILL.md</code></sub><br/><br/>
+      <a href="https://github.com/Tharun4743/TharunPilot"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
     </td>
   </tr>
 </table>
