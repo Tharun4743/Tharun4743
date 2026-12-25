@@ -1,18 +1,27 @@
 <div align="center">
 
-# Tharunkumar K
+# Hi, I'm Tharunkumar K 👋
 
-**Full-Stack Systems Engineer · AI/ML & Agentic Systems · B.Tech IT @ VSBEC**
+### 🚀 Full-Stack Systems Engineer · AI/ML Developer · B.Tech IT @ VSBEC
 
-🎓 **V.S.B. Engineering College, Karur** (2024–2028 · CGPA 8.5) &nbsp;·&nbsp; 📍 **Dharapuram, India**
+<p align="center">
+  🎓 <b>B.Tech in Information Technology</b> at <a href="https://vsbec.com"><b>V.S.B. Engineering College, Karur</b></a> (2024–2028 · CGPA 8.5)<br/>
+  📍 <b>Dharapuram, India</b>
+</p>
 
-<br/>
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Full--Stack_%26_AI_Systems-0284c7?style=for-the-badge" alt="Focus Full-Stack and AI Systems" />
+  <img src="https://img.shields.io/badge/Code_Thugs_2K26-1st_Place_Winner-ffd700?style=for-the-badge" alt="Code Thugs 2K26 1st Place Winner" />
+  <img src="https://img.shields.io/badge/SIH_2025_%26_2026-Top_50_Nominee-10b981?style=for-the-badge" alt="SIH 2025 and 2026 Top 50" />
+</p>
 
-<a href="https://tharunkumark4743.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="RESUME.md"><img src="https://img.shields.io/badge/Resume-181717?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" /></a>
-<a href="https://www.linkedin.com/in/tharunkumark4743"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://leetcode.com/u/Tharunkumar__K/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
-<a href="mailto:tharunkumark42007@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<p align="center">
+  <a href="https://tharunkumark4743.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="RESUME.md"><img src="https://img.shields.io/badge/Resume-181717?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" /></a>
+  <a href="https://www.linkedin.com/in/tharunkumark4743"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/Tharunkumar__K/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+  <a href="mailto:tharunkumark42007@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 </div>
 
