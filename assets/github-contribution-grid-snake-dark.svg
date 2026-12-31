@@ -338,7 +338,7 @@
 }
 .c_31_5 { animation: c_31_5 28000ms linear infinite; }
 @keyframes c_31_4 {
-  0%, 51.77% { fill: var(--c2); }
+  0%, 51.77% { fill: var(--c3); }
   51.82%, 100% { fill: var(--c0); }
 }
 .c_31_4 { animation: c_31_4 28000ms linear infinite; }
@@ -673,7 +673,7 @@
 }
 .c_40_5 { animation: c_40_5 28000ms linear infinite; }
 @keyframes c_40_6 {
-  0%, 67.61% { fill: var(--c2); }
+  0%, 67.61% { fill: var(--c3); }
   67.66%, 100% { fill: var(--c0); }
 }
 .c_40_6 { animation: c_40_6 28000ms linear infinite; }
@@ -928,7 +928,7 @@
 }
 .c_48_0 { animation: c_48_0 28000ms linear infinite; }
 @keyframes c_48_1 {
-  0%, 79.67% { fill: var(--c3); }
+  0%, 79.67% { fill: var(--c4); }
   79.72%, 100% { fill: var(--c0); }
 }
 .c_48_1 { animation: c_48_1 28000ms linear infinite; }
@@ -953,7 +953,7 @@
 }
 .c_48_5 { animation: c_48_5 28000ms linear infinite; }
 @keyframes c_48_6 {
-  0%, 80.85% { fill: var(--c2); }
+  0%, 80.85% { fill: var(--c3); }
   80.90%, 100% { fill: var(--c0); }
 }
 .c_48_6 { animation: c_48_6 28000ms linear infinite; }
@@ -993,7 +993,7 @@
 }
 .c_49_0 { animation: c_49_0 28000ms linear infinite; }
 @keyframes c_50_0 {
-  0%, 82.74% { fill: var(--c2); }
+  0%, 82.74% { fill: var(--c3); }
   82.79%, 100% { fill: var(--c0); }
 }
 .c_50_0 { animation: c_50_0 28000ms linear infinite; }
@@ -1083,7 +1083,7 @@
 }
 .c_52_3 { animation: c_52_3 28000ms linear infinite; }
 @keyframes c_52_4 {
-  0%, 87.00% { fill: var(--c1); }
+  0%, 87.00% { fill: var(--c4); }
   87.05%, 100% { fill: var(--c0); }
 }
 .c_52_4 { animation: c_52_4 28000ms linear infinite; }
@@ -3447,7 +3447,7 @@
 <rect class="cell c_31_1" x="496" y="16" width="12" height="12" rx="2" ry="2" fill="var(--c4)" />
 <rect class="cell c_31_2" x="496" y="32" width="12" height="12" rx="2" ry="2" fill="var(--c1)" />
 <rect class="cell c_31_3" x="496" y="48" width="12" height="12" rx="2" ry="2" fill="var(--c4)" />
-<rect class="cell c_31_4" x="496" y="64" width="12" height="12" rx="2" ry="2" fill="var(--c2)" />
+<rect class="cell c_31_4" x="496" y="64" width="12" height="12" rx="2" ry="2" fill="var(--c3)" />
 <rect class="cell c_31_5" x="496" y="80" width="12" height="12" rx="2" ry="2" fill="var(--c4)" />
 <rect class="cell c_31_6" x="496" y="96" width="12" height="12" rx="2" ry="2" fill="var(--c4)" />
 <rect class="cell c_32_0" x="512" y="0" width="12" height="12" rx="2" ry="2" fill="var(--c4)" />
@@ -3512,7 +3512,7 @@
 <rect class="cell c_40_3" x="640" y="48" width="12" height="12" rx="2" ry="2" fill="var(--c2)" />
 <rect class="cell c_40_4" x="640" y="64" width="12" height="12" rx="2" ry="2" fill="var(--c4)" />
 <rect class="cell c_40_5" x="640" y="80" width="12" height="12" rx="2" ry="2" fill="var(--c2)" />
-<rect class="cell c_40_6" x="640" y="96" width="12" height="12" rx="2" ry="2" fill="var(--c2)" />
+<rect class="cell c_40_6" x="640" y="96" width="12" height="12" rx="2" ry="2" fill="var(--c3)" />
 <rect class="cell c_41_0" x="656" y="0" width="12" height="12" rx="2" ry="2" fill="var(--c2)" />
 <rect class="cell c_41_1" x="656" y="16" width="12" height="12" rx="2" ry="2" fill="var(--c4)" />
 <rect class="cell c_41_2" x="656" y="32" width="12" height="12" rx="2" ry="2" fill="var(--c3)" />
@@ -3563,12 +3563,12 @@
 <rect class="cell c_47_5" x="752" y="80" width="12" height="12" rx="2" ry="2" fill="var(--c2)" />
 <rect class="cell c_47_6" x="752" y="96" width="12" height="12" rx="2" ry="2" fill="var(--c4)" />
 <rect class="cell c_48_0" x="768" y="0" width="12" height="12" rx="2" ry="2" fill="var(--c3)" />
-<rect class="cell c_48_1" x="768" y="16" width="12" height="12" rx="2" ry="2" fill="var(--c3)" />
+<rect class="cell c_48_1" x="768" y="16" width="12" height="12" rx="2" ry="2" fill="var(--c4)" />
 <rect class="cell c_48_2" x="768" y="32" width="12" height="12" rx="2" ry="2" fill="var(--c2)" />
 <rect class="cell c_48_3" x="768" y="48" width="12" height="12" rx="2" ry="2" fill="var(--c1)" />
 <rect class="cell c_48_4" x="768" y="64" width="12" height="12" rx="2" ry="2" fill="var(--c2)" />
 <rect class="cell c_48_5" x="768" y="80" width="12" height="12" rx="2" ry="2" fill="var(--c2)" />
-<rect class="cell c_48_6" x="768" y="96" width="12" height="12" rx="2" ry="2" fill="var(--c2)" />
+<rect class="cell c_48_6" x="768" y="96" width="12" height="12" rx="2" ry="2" fill="var(--c3)" />
 <rect class="cell c_49_0" x="784" y="0" width="12" height="12" rx="2" ry="2" fill="var(--c2)" />
 <rect class="cell c_49_1" x="784" y="16" width="12" height="12" rx="2" ry="2" fill="var(--c4)" />
 <rect class="cell c_49_2" x="784" y="32" width="12" height="12" rx="2" ry="2" fill="var(--c3)" />
@@ -3576,7 +3576,7 @@
 <rect class="cell c_49_4" x="784" y="64" width="12" height="12" rx="2" ry="2" fill="var(--c3)" />
 <rect class="cell c_49_5" x="784" y="80" width="12" height="12" rx="2" ry="2" fill="var(--c4)" />
 <rect class="cell c_49_6" x="784" y="96" width="12" height="12" rx="2" ry="2" fill="var(--c3)" />
-<rect class="cell c_50_0" x="800" y="0" width="12" height="12" rx="2" ry="2" fill="var(--c2)" />
+<rect class="cell c_50_0" x="800" y="0" width="12" height="12" rx="2" ry="2" fill="var(--c3)" />
 <rect class="cell c_50_1" x="800" y="16" width="12" height="12" rx="2" ry="2" fill="var(--c4)" />
 <rect class="cell c_50_2" x="800" y="32" width="12" height="12" rx="2" ry="2" fill="var(--c4)" />
 <rect class="cell c_50_3" x="800" y="48" width="12" height="12" rx="2" ry="2" fill="var(--c4)" />
@@ -3594,7 +3594,7 @@
 <rect class="cell c_52_1" x="832" y="16" width="12" height="12" rx="2" ry="2" fill="var(--c2)" />
 <rect class="cell c_52_2" x="832" y="32" width="12" height="12" rx="2" ry="2" fill="var(--c2)" />
 <rect class="cell c_52_3" x="832" y="48" width="12" height="12" rx="2" ry="2" fill="var(--c3)" />
-<rect class="cell c_52_4" x="832" y="64" width="12" height="12" rx="2" ry="2" fill="var(--c1)" />
+<rect class="cell c_52_4" x="832" y="64" width="12" height="12" rx="2" ry="2" fill="var(--c4)" />
 <rect class="cell" x="832" y="80" width="12" height="12" rx="2" ry="2" fill="var(--c0)" />
 <rect class="cell" x="832" y="96" width="12" height="12" rx="2" ry="2" fill="var(--c0)" />
 
